@@ -1,4 +1,4 @@
-import { Body, Controller, Post } from '@nestjs/common';
+import { Body, Controller, Get, Post } from '@nestjs/common';
 import { LostpetsService } from './lostpets.service';
 
 @Controller('lost-pets')
@@ -9,5 +9,9 @@ export class LostpetsController {
     @Post()
     async createLostPet(@Body() lostPetDto: any) {
         return await this.lostpetsService.createLostPet(lostPetDto);
+    }
+    @Get()
+    async getLostPets() {
+        return await this.lostpetsService.getLostPets();
     }
 }
