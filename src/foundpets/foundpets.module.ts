@@ -7,6 +7,7 @@ import { LostPet } from 'src/core/db/entities/lostPet.entity';
 import { EmailModule } from 'src/email/email.module';
 import { CacheModule } from 'src/cache/cache.module';
 
+//Se importo Cache Module
 @Module({
   imports: [
     TypeOrmModule.forFeature([FoundPet, LostPet]),
